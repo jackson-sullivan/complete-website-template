@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+.pnpm/
+
+# Build outputs
+dist/
+.output/
+.nuxt/
+.nitro/
+
+# Generated files
+*.d.ts
+auto-imports.d.ts
+components.d.ts
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+.temp/
+.tmp/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Documentation builds
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# Package files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
