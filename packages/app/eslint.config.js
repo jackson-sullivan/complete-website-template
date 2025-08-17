@@ -21,7 +21,18 @@ export default [
         console: 'readonly',
         process: 'readonly',
         performance: 'readonly',
-        setTimeout: 'readonly'
+        setTimeout: 'readonly',
+        global: 'readonly',
+        __dirname: 'readonly',
+        PerformanceObserver: 'readonly',
+        HTMLElement: 'readonly',
+        expect: 'readonly',
+        vi: 'readonly',
+        describe: 'readonly',
+        it: 'readonly',
+        test: 'readonly',
+        beforeEach: 'readonly',
+        afterEach: 'readonly'
       }
     },
     plugins: {

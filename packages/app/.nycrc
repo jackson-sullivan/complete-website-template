@@ -1,0 +1,28 @@
+{
+  "extends": "@istanbuljs/nyc-config-typescript",
+  "all": true,
+  "check-coverage": true,
+  "reporter": [
+    "text",
+    "text-summary",
+    "html",
+    "lcov",
+    "json"
+  ],
+  "exclude": [
+    "coverage/**",
+    "packages/*/test{,s}/**",
+    "packages/*/*.test.{js,cjs,mjs,ts,tsx,jsx}",
+    "packages/*/*.spec.{js,cjs,mjs,ts,tsx,jsx}",
+    "packages/*/*.d.ts",
+    "**/*.d.ts",
+    "**/*.config.{js,ts}",
+    "**/*.stories.{js,ts,tsx,jsx}",
+    "**/vitest.setup.ts",
+    "**/vitest.config.ts"
+  ],
+  "branches": 95,
+  "functions": 95,
+  "lines": 95,
+  "statements": 95
+}
